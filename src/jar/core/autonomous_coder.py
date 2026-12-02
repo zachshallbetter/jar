@@ -504,7 +504,7 @@ def research_task(cfg: dict) -> dict | None:
 
 
 # ── Symbol tools (#831): one function at a time instead of a file's first 6,000 characters ──────────
-# reflective-index (Zach's private repo, ~/Projects/reflective-index) is shipped to titan by archive, like titan-node.
+# reflective-index (public: github.com/zachshallbetter/reflective-index) is shipped to titan by archive, like titan-node.
 # Absent, the coder runs with its file tools only. Its cache lives beside the checkouts, never inside one (it would
 # show up in the diff).
 REFLECTIVE_INDEX_SRC = os.environ.get("REFLECTIVE_INDEX_SRC") or os.path.join(
