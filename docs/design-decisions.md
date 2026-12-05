@@ -30,7 +30,7 @@ The mass-production thought experiment ("what if we were selling these?") forced
 
 ### 2.2 One Port
 
-**Decision:** Jar exposes a single HTTP port (default 7779, configurable via `$AGENT_API_PORT`).
+**Decision:** Jar exposes a single HTTP port (default 7770, configurable via `$AGENT_API_PORT`).
 
 **Rejected:** Titan's 42-port topology (API, coordinator, knowledge base, graph sync, mail, calendar, push, canary, …).
 
@@ -78,7 +78,7 @@ The mass-production thought experiment ("what if we were selling these?") forced
 
 ### 2.6 Setup Wizard — OOBE in 3 Minutes
 
-**Decision:** First boot presents an interactive setup wizard at `http://localhost:7779/setup` (or the LAN IP). No terminal required.
+**Decision:** First boot presents an interactive setup wizard at `http://localhost:7770/setup` (or the LAN IP). No terminal required.
 
 **Rejected:** CLI-only setup, environment variable files that users must hand-edit.
 

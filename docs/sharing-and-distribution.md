@@ -13,7 +13,7 @@ The recipient gets access to your running instance over Tailscale. Nothing insta
 **Setup:**
 1. Install Tailscale on both machines.
 2. Add the recipient's machine to your Tailscale network (or share the node via Tailscale's share feature).
-3. The recipient opens `http://<your-tailscale-ip>:7779` in a browser.
+3. The recipient opens `http://<your-tailscale-ip>:7770` in a browser.
 
 **Trade-offs:**
 
@@ -43,7 +43,7 @@ cd jar
 ./install.sh
 ```
 
-After install, `jar run` starts the local node. First-run wizard at `http://localhost:7779/setup`.
+After install, `jar run` starts the local node. First-run wizard at `http://localhost:7770/setup`.
 
 **Trade-offs:**
 

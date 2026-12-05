@@ -21,7 +21,7 @@ Jar is built on the opposite philosophy:
 ## Installation
 
 ### 1. Requirements
-* macOS (Apple Silicon or Intel, macOS 12+) or Linux (Ubuntu, Debian, Fedora, Arch; x86_64 or aarch64)
+* macOS (Apple Silicon or Intel) or Linux (Ubuntu, Debian, Fedora, Arch; x86_64 or aarch64)
 * Python 3.10+
 
 ### 2. Install in One Step
@@ -80,6 +80,9 @@ jar logs      # Stream live operational logs
 * [Architecture & Storage Contract](docs/architecture.md)
 * [Hierarchy of Authority (AUTHORITY.md)](AUTHORITY.md)
 * [Project Intent (PROJECT_INTENT.md)](PROJECT_INTENT.md)
+* [Design decisions](docs/design-decisions.md)
+* [Hardware constraints](docs/hardware-constraints.md)
+* [Sharing and distribution](docs/sharing-and-distribution.md)
 
 ---
 
@@ -109,7 +112,6 @@ This runs the unit tests in `tests/test_jar.py` (hardware profiling and setup-UR
 * Version `0.1.0`, with no tagged releases. `PROJECT_INTENT.md` records the status as Active, with Stage 1 implementation initiated 2026-10-29.
 * Per `AUTHORITY.md`, documented does not mean implemented, tested or empirically validated. The test suite is two unit tests; treat the capabilities above as goals unless the source and tests show them.
 * By default the server listens on all network interfaces (`AGENT_API_HOST` defaults to `0.0.0.0`) on port 7770 (`AGENT_API_PORT`).
-* `docs/design-decisions.md` mentions a default port of 7779; the code and this README use 7770.
 
 ---
 
